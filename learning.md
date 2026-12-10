@@ -32,8 +32,8 @@ Welcome to **Cybersecurity learning resources**! This project serves as a centra
 * [Upguard](https://www.upguard.com/)
 * [Panorays](https://panorays.com/)
 * [Security Scorecard](https://platform.securityscorecard.io/#/scorecard/aarondhunt.com)
-* [Risk Recon] (https://www.riskrecon.com/solutions/riskrecon-assessments)
-* [Akamai LKE: Managed Kubernetes Engine] (https://www.akamai.com/cloud/pricing/kubernetes)  [Akamai Pricing](https://www.akamai.com/cloud/pricing)
+* [Risk Recon](https://www.riskrecon.com/solutions/riskrecon-assessments)
+* [Akamai LKE: Managed Kubernetes Engine](https://www.akamai.com/cloud/pricing/kubernetes)  [Akamai Pricing](https://www.akamai.com/cloud/pricing)
 
 * [AI Job Search](https://github.com/ai-job-search-dev/ai-job-search)
   
