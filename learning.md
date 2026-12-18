@@ -18,6 +18,7 @@ Welcome to **Cybersecurity learning resources**! This project serves as a centra
 * [Microsoft Security 101](https://www.microsoft.com/en-us/security/business/security-101?sortBy=newest-oldest)
 * [Microsoft Accelerate for Security](https://www.microsoft.com/en-us/security/solutions/frontier-accelerate-security)
 * [Microsoft Certified: Security, Compliance, and Identity Fundamentals](https://learn.microsoft.com/en-us/credentials/certifications/security-compliance-and-identity-fundamentals/?practice-assessment-type=certification)
+
  
 * [Logscale Documentation](https://library.humio.com/index.html?redirected=true)
 * [ChiefGyk3D](https://chiefgyk3d.com/) [Projects](https://github.com/chiefgyk3d#-open-source-projects)
@@ -44,4 +45,5 @@ Welcome to **Cybersecurity learning resources**! This project serves as a centra
 * [Manager Tools](https://www.manager-tools.com)
 * [GRC Templates](https://grctemplates.com)
 * [WoltersKluwer](https://wolterskluwer.com)
+* [Awesome Hacking with GitHub](https://github.com/Hack-with-Github/Awesome-Hacking)
 * 
