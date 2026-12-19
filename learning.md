@@ -46,4 +46,10 @@ Welcome to **Cybersecurity learning resources**! This project serves as a centra
 * [GRC Templates](https://grctemplates.com)
 * [WoltersKluwer](https://wolterskluwer.com)
 * [Awesome Hacking with GitHub](https://github.com/Hack-with-Github/Awesome-Hacking)
+
+## Blogs
+* [Scott Helme](https://scotthelme.co.uk/)
+* [Krebs on Security](https://krebsonsecurity.com/)
+* [Bruce Schneier](https://www.schneier.com/)
+* [Troy Hunt](https://www.troyhunt.com/)
 * 
